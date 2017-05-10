@@ -1,5 +1,15 @@
 # OctoAPI Funktionen
 ## retrieve(**kwargs) und issue(**kwargs)
+Bis auf wenige Einzelfälle greift im OctoPI-Skript jede get- bzw. post- Funktion auf die retrieve- bzw. issue-Funktion zu. Der Parameter kwargs, ausgesprochen "keyword arguments", ist ein Dictionary, das alle erforderlichen Daten für einen HTML-Request enthält. Der API-Key und die API-URL bilden hier eine Ausnahme: Sie sind nicht in den kwargs enthalten, sondern werden von dem OctoPrint_API-Object aus der .conf-Datei eingelesen.
+
+### retrieve(**kwargs)
+- parameters: kwargs, erforderliche Daten für einen HTML-Request
+- returns: ein Dictionary, indem angeforderten OctoPrint Informationen enthalten sind
+
+### issue(**kwargs)
+- parameters: kwargs, erforderliche Daten für einen HTML-Request
+- returns: wenn möglich ein Dictionary, indem Befehlsinformationen enthalten sind
+
 ## OctoPrint Versionsinformationen
 ### get_version_dict()
 - parameters: keine
