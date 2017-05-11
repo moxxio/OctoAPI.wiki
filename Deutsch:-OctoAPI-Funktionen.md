@@ -302,3 +302,5 @@ Die post_settings-Funktion kann generell benutzt werden, um jegliche post-Einste
 #### get_users_dict()
 - parameters: keine
 - returns: ein Dictionary mit allen gespeicherten Benutzern
+
+*wer Fehler findet darf sie behalten ;)*
