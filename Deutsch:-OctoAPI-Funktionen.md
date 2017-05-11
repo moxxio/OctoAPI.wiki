@@ -52,6 +52,6 @@ Die post_connection-Funktion kann generell benutzt werden, um jegliche post-Verb
 #### get_files_dict(recursive = False, path = "")
 - parameters: recursive, path
    * recursive: optional, falls gesetzt werden alle Unterordner rekursiv durchlaufen, default = False
-   * path: optional, falls angegeben wird die Abfrage im angegebenen Pfad gestartet, **dem Pfad muss ein "/" vorangestellt sein**, kann auch auf eine einzelne Datei zeigen, default = ""
+   * path: optional, falls angegeben wird die Abfrage im angegebenen Pfad gestartet, **dem Pfad muss ein "/" vorangestellt sein**, kann auch auf eine einzelne Datei zeigen,   default = ""
 - returns: ein Dictionary, indem die angeforderten Pfad- bzw. Dateiinformationen enthalten sind
 
