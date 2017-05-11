@@ -220,6 +220,56 @@ Die post_bed-Funktion kann generell benutzt werden, um jegliche post-Bettanfrage
 - does: setzt den Offset für das Tool0
 - returns: response-Objekt
 
+#### post_printhead(**kwargs) - Oberfunktion
+Die post_printhead-Funktion kann generell benutzt werden, um jegliche post-Printheadanfragen zu stellen. Alle anderen post-Printheadfunktionen rufen die post_printhead-Oberfunktion auf. Die post_printhead-Funktion ruft wiederum die issue-Funktion auf.
+- parameters: kwargs, mögliche Parameter siehe [hier](http://docs.octoprint.org/en/master/api/printer.html#issue-a-print-head-command)
+- does: allgemeine post-Printheadanfrage gemäß dem/den übergebenem/übergebenen Parameter(n)
+returns: response-Objekt
+
+#### post_refresh_sd()
+- parameters: keine
+- returns: response-Objekt
+
+#### post_release_sd()
+- parameters: keine
+- returns: response-Objekt
+
+#### post_sd(**kwargs) - Oberfunktion
+Die post_sd-Funktion kann generell benutzt werden, um jegliche post-SD-Anfragen zu stellen. Alle anderen post-SD-Funktionen rufen die post_sd-Oberfunktion auf. Die post_sd-Funktion ruft wiederum die issue-Funktion auf.
+- parameters: kwargs, mögliche Einträge siehe [hier](http://docs.octoprint.org/en/master/api/printer.html#issue-an-sd-command)
+- allgemeine post-SD-Anfrage gemäß den Parametern
+- returns: response-Objekt 
+
+#### post_select_tool(tool)
+- parameters: tool
+   * tool: auszuwählendes Tool
+- does: wählt das angegebene Tool aus
+- returns: response-Objekt
+
+#### post_target_bed(bed)
+- parameters: bed
+   * bed: Zieltemperatur Bett
+- does: heizt das Bett auf die Zieltemperatur
+- returns: response-Objekt
+
+#### post_target_tools(**kwargs)
+- parameters: kwargs, Beispielparameter:
+   * "tool0": 190
+   * "tool1": 210
+- does: heizt die angegebenen Tools auf die Zieltemperatur
+- returns: response-Objekt
+
+#### post_target_tool0(target)
+- parameters: target
+   * target: Zieltemperatur
+- does: heizt das Tool0 auf die Zieltemperatur
+- returns: response-Objekt
+
+#### post_tool(**kwargs) - Oberfunktion
+Die post_tool-Funktion kann generell benutzt werden, um jegliche post-Toolanfragen zu stellen. Alle anderen post-tool-Funktionen rufen die post_tool-Oberfunktion auf. Die post_tool-Funktion ruft wiederum die issue-Funktion auf.
+- parameters: kwargs: mögliche Parameter siehe [hier](http://docs.octoprint.org/en/master/api/printer.html#issue-a-tool-command)
+- does: allgemeine post-Toolanfrage gemäß den Parametern
+
 ## OctoPrint Printerprofil-Operationen
 #### get_printerprofiles_dict()
 - parameters: keine
@@ -235,6 +285,12 @@ Die post_bed-Funktion kann generell benutzt werden, um jegliche post-Bettanfrage
 #### get_setting_dict()
 - parameters: keine
 - returns: ein Dictionary, das Daten über Einstellungen enthält
+
+#### post_settings(**kwargs) - Oberfunktion
+Die post_settings-Funktion kann generell benutzt werden, um jegliche post-Einstellungsanfragen zu stellen. Alle anderen post-setting-Funktionen rufen die post_setting-Oberfunktion auf. Die post_setting-Funktion ruft wiederum die issue-Funktion auf.
+- parameters: kwargs: mögliche Einträge siehe [hier](http://docs.octoprint.org/en/master/api/settings.html#save-settings)
+- does: ändert die Einstellungen anhand der übergebenen Parametern
+- returns: response-Objekt
 
 ## OctoPrint System
 #### get_systemCommands_dict(source = "")
