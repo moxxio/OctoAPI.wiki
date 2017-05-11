@@ -1,5 +1,5 @@
 # Willkommen auf dem OctoAPI-Wiki!
-Hier findest du Informationen zu allen Funktionen und der OctoPrint_API Klasse.
+Hier findest du Informationen zu allen Funktionen und der OctoPrint_API Klasse des Skripts.
 
 Das Modul stellt eine Palette an Funktionen und eine Klasse bereit. Die OctoPrint_API-Klasse kann verwendet werden, um eigene OctoPrint API-Requests zu erstellen. Generell ist es jedoch einfacher die vorgefertigten Funktionen zu verwenden.
 
