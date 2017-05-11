@@ -11,13 +11,13 @@ Bis auf wenige Einzelfälle greift im OctoPI-Skript jede get- bzw. post-Funktion
 - returns: wenn möglich ein Dictionary, indem Befehlsinformationen enthalten sind
 
 ## OctoPrint Versionsinformationen
-### get_version_dict()
+#### get_version_dict()
 - parameters: keine
 - returns: ein Dictionary, indem die OctoPrint Versionsinformationen enthalten sind
 
 ## OctoPrint Druckerverbindung
-### get_connection_dict()
+#### get_connection_dict()
 - parameters: keine
 - returns: ein Dictionary, indem die OctoPrint Druckerverbindungsinformationen enthalten sind
 
-### post_
+#### post_
