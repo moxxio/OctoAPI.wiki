@@ -10,6 +10,7 @@ Um den Aufbau der Requests und Responses bzw. Rückgabewerte besser zu verstehen
 
 
 ## Generell hilfreiche Internetseiten
+Sortiert nach Relevanz:
 - http://docs.python-requests.org/en/master/
 - http://docs.octoprint.org/en/master/api/index.html
 - https://de.wikipedia.org/wiki/HTTP-Statuscode
