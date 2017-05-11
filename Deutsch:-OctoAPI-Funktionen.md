@@ -29,8 +29,15 @@ Bis auf wenige Einzelfälle greift im OctoAPI-Skript jede get- bzw. post-Funktio
    * printerProfile: optional, wenn nicht angegeben wird das aktuelle Profil verwendet
    * save: optional, bei 'True' wird der angegebene Port und die angegebene Baudrate als Preference gesetzt, default = False
    * autoconnect: optional, wenn gesetzt verbindet sich OctoPrint im Startup automatisch mit dem Drucker
-- does: befiehlt OctoPrint, sich mit dem Drucker zu verbinden
+- does: befiehlt OctoPrint, sich mit dem Drucker mit den übergebenen Parametern zu verbinden
 - returns: nichts
 
-#### **post_connection()** - Oberfunktion
--
+#### post_connection(**kwargs) - Oberfunktion
+Die post_connection-Funktion kann generell benutzt werden, um jegliche post-Verbindungsanfragen zu stellen. Alle anderen Verbindungsfunktion rufen die post_connection-Oberfunktion auf. Die post_connection-Funktion ruft wiederum die issue-Funktion auf.
+- parameters: kwargs, mögliche Eintriege: siehe [hier](http://docs.octoprint.org/en/master/api/connection.html)
+- does: allgemeine post-Verbindungsanfrage an das OctoPrint gemäß dem/den Parameter(n)
+- returns: nichts
+
+#### post_disconnect()
+- parameters: keine
+- does: befiehlt OctoPrint, sich von dem verbundenen Drucker
