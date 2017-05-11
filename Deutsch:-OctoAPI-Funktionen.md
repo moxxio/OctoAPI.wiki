@@ -1,13 +1,15 @@
 # OctoAPI Funktionen
 ## retrieve(**kwargs) und issue(**kwargs)
-Bis auf wenige Einzelfälle greift im OctoPI-Skript jede get- bzw. post-Funktion auf die retrieve- bzw. issue-Funktion zu. Der Parameter kwargs ist ein Dictionary, das alle erforderlichen Daten für einen HTML-Request enthält. Der API-Key und die API-URL bilden hierbei eine Ausnahme: Sie sind nicht in den kwargs enthalten, sondern werden von dem OctoPrint_API-Objekt aus der .conf-Datei eingelesen. Das wurde absichtlich so implementiert, um bequemer mit OctoPrint_API-Objekten arbeiten zu können.
+Bis auf wenige Einzelfälle greift im OctoAPI-Skript jede get- bzw. post-Funktion auf die retrieve- bzw. issue-Funktion zurück. Der Parameter kwargs ist dabei ein Dictionary, das alle erforderlichen Daten für einen HTML-Request enthält. Der API-Key und die API-URL bilden hierbei eine Ausnahme: Sie sind nicht in den kwargs enthalten, sondern werden von dem OctoPrint_API-Objekt aus der .conf-Datei eingelesen. Das wurde absichtlich so implementiert, um bequemer mit OctoPrint_API-Objekten arbeiten zu können.
 
-### retrieve(**kwargs)
+#### retrieve(**kwargs)
 - parameters: kwargs, erforderliche Daten für einen HTML-GET-Request
+- does: erstellt ein OctoPrint_API-Objekt und ruft dessen get()-Funktion auf
 - returns: ein Dictionary, indem angeforderten OctoPrint Informationen enthalten sind
 
-### issue(**kwargs)
+#### issue(**kwargs)
 - parameters: kwargs, erforderliche Daten für einen HTML-POST-Request
+- does: erstellt ein OctoPrint_API-Objekt und ruft dessen post()-Funktion auf
 - returns: wenn möglich ein Dictionary, indem Befehlsinformationen enthalten sind
 
 ## OctoPrint Versionsinformationen
@@ -20,4 +22,13 @@ Bis auf wenige Einzelfälle greift im OctoPI-Skript jede get- bzw. post-Funktion
 - parameters: keine
 - returns: ein Dictionary, indem die OctoPrint Druckerverbindungsinformationen enthalten sind
 
-#### post_
+#### post_connect(**kwargs)
+- parameters: kwargs
+   * wefesdf
+   * sdfsdf
+   * sdfsdf
+- does: befiehlt OctoPrint, sich mit dem Drucker zu verbinden
+- returns: nichts
+
+#### post_connection() - Oberfunktion
+-
