@@ -10,7 +10,7 @@ Bis auf wenige Einzelfälle greift im OctoAPI-Skript jede get- bzw. post-Funktio
 #### issue(**kwargs)
 - parameters: kwargs, erforderliche Daten für einen HTML-POST-Request
 - does: erstellt ein OctoPrint_API-Objekt und ruft dessen post()-Funktion auf
-- returns: wenn möglich ein Dictionary, indem Befehlsinformationen enthalten sind
+- returns: ein Response-Objekt, indem Befehlsinformationen enthalten sind
 
 ## OctoPrint Versionsinformationen
 #### get_version_dict()
