@@ -23,10 +23,11 @@ Bis auf wenige Einzelfälle greift im OctoAPI-Skript jede get- bzw. post-Funktio
 - returns: ein Dictionary, indem die OctoPrint Druckerverbindungsinformationen enthalten sind
 
 #### post_connect(**kwargs)
-- parameters: kwargs
-   * wefesdf
-   * sdfsdf
-   * sdfsdf
+- parameters: kwargs, mögliche Einträge:
+   * port: optional, wenn nicht angegeben wird die portPreference-Variable oder Autodetektion verwendet
+   * baudrate: optional, wenn nicht angegeben wird die baudratePreference-Variable oder Autodetekion genutzt
+   * printerProfile: optional, wenn nicht angegeben wird das aktuelle Profil verwendet
+   * save: optional, bei 'True' wird der angegebene Port und die angegebene Baudrate als Preference gesetzt, default = False
 - does: befiehlt OctoPrint, sich mit dem Drucker zu verbinden
 - returns: nichts
 
