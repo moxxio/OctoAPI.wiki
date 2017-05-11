@@ -28,8 +28,9 @@ Bis auf wenige Einzelfälle greift im OctoAPI-Skript jede get- bzw. post-Funktio
    * baudrate: optional, wenn nicht angegeben wird die baudratePreference-Variable oder Autodetekion genutzt
    * printerProfile: optional, wenn nicht angegeben wird das aktuelle Profil verwendet
    * save: optional, bei 'True' wird der angegebene Port und die angegebene Baudrate als Preference gesetzt, default = False
+   * autoconnect: optional, wenn gesetzt verbindet sich OctoPrint im Startup automatisch mit dem Drucker
 - does: befiehlt OctoPrint, sich mit dem Drucker zu verbinden
 - returns: nichts
 
-#### post_connection() - Oberfunktion
+#### **post_connection()** - Oberfunktion
 -
