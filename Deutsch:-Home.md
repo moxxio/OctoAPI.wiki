@@ -63,3 +63,5 @@ Sortiert nach Relevanz:
 - http://docs.python-requests.org/en/master/
 - http://docs.octoprint.org/en/master/api/index.html
 - https://de.wikipedia.org/wiki/HTTP-Statuscode
+
+*Wer Fehler findet darf sie behalte ;)*
