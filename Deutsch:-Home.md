@@ -8,55 +8,55 @@ Um die OctoPrint API vollständig ausnutzen zu können, ist es hilfreich, sich d
 Mancheiner wird sich fragen, warum der Aufbau des Skripts so verschachtelt ist. Das wurde absichtlich so implementiert, da viele Funktionen zusammengefasst werden können, da sie auf die gleiche URL mit dem gleichen Kommando zugreifen. Die Schachtelung erspart somit letztendlich Schreibart und erleichtert die Code-Wartung im Falle einer API-Änderung.
 
 #### GET-Request
--> Aufruf einer spezialisierten Funktion
-   -> Aufruf der jeweiligen Oberfunktion (falls vorhanden)
-      -> Aufruf der retrieve-Funktion
-         -> Instanziierung der OctoPrint_API-Klasse
-         -> Aufruf der OctoPrint_API get-Funktion
-            -> GET-Request erstellen und stellen
-            -> Antwort überprüfen und die in ein Dictionary transformierte Antwort zurückgeben
-         -> Rückgabe der get-Rückgabewertes
-      -> Rückgabe des retrieve-Rückgabewertes
-   -> Rückgabe des Oberfunktionsrückgabewertes
--> Rückgabe der spezielisierten Funktion
+- Aufruf einer spezialisierten Funktion
+   - Aufruf der jeweiligen Oberfunktion (falls vorhanden)
+      - Aufruf der retrieve-Funktion
+         - Instanziierung der OctoPrint_API-Klasse
+         - Aufruf der OctoPrint_API get-Funktion
+            - GET-Request erstellen und stellen
+            - Antwort überprüfen und die in ein Dictionary transformierte Antwort zurückgeben
+         - Rückgabe der get-Rückgabewertes
+      - Rückgabe des retrieve-Rückgabewertes
+   - Rückgabe des Oberfunktionsrückgabewertes
+- Rückgabe der spezielisierten Funktion
 
 Beispiel:
--> Aufruf get_completion
-   -> Aufruf get_job_dict
-      -> Aufruf retrieve
-         -> Instanziierung der OctoPrint_API-Klasse
-         -> Aufruf der OctoPrint_API get-Funktion
-            -> GET-Request erstellen und stellen
-            -> Antwort überprüfen und die in ein Dictionary transformierte Antwort zurückgeben
-         -> Rückgabe des Dictionarys
-    -> Rückgabe des Dictionarys
--> Rückgabe des Completion-Wertes aus dem Dictionary
+- Aufruf get_completion
+   - Aufruf get_job_dict
+      - Aufruf retrieve
+         - Instanziierung der OctoPrint_API-Klasse
+         - Aufruf der OctoPrint_API get-Funktion
+            - GET-Request erstellen und stellen
+            - Antwort überprüfen und die in ein Dictionary transformierte Antwort zurückgeben
+         - Rückgabe des Dictionarys
+    - Rückgabe des Dictionarys
+- Rückgabe des Completion-Wertes aus dem Dictionary
 
 #### POST-Request
--> Aufruf einer spezialisierten Funktion
-   -> Aufruf der jeweiligen Oberfunktion (falls vorhanden)
-      -> Aufruf der issue-Funktion
-         -> Instanziierung der OctoPrint_API-Klasse
-         -> Aufruf der OctoPrint_API post-Funktion
-            -> POST-Request erstellen und stellen
-            -> Antwort überprüfen und zurückgeben
-         -> Rückgabe der get-Rückgabewertes
-      -> Rückgabe des retrieve-Rückgabewertes
-   -> Rückgabe des Oberfunktionsrückgabewertes
--> Rückgabe der spezielisierten Funktion
+- Aufruf einer spezialisierten Funktion
+   - Aufruf der jeweiligen Oberfunktion (falls vorhanden)
+      - Aufruf der issue-Funktion
+         - Instanziierung der OctoPrint_API-Klasse
+         - Aufruf der OctoPrint_API post-Funktion
+            - POST-Request erstellen und stellen
+            - Antwort überprüfen und zurückgeben
+         - Rückgabe der get-Rückgabewertes
+      - Rückgabe des retrieve-Rückgabewertes
+   - Rückgabe des Oberfunktionsrückgabewertes
+- Rückgabe der spezielisierten Funktion
 
 Beispiel:
--> Aufruf post_home
-   -> Aufruf post_printhead
-      -> Aufruf issue
-         -> Instanziierung der OctoPrint_API-Klasse
-         -> Aufruf der OctoPrint_API post-Funktion
-            -> POST-Request erstellen und stellen
-            -> Antwort überprüfen und zurückgeben
-         -> Rückgabe der Response
-      -> Rückgabe der Response
-   -> Rückgabe der Response
--> Rückgabe der Response
+- Aufruf post_home
+   - Aufruf post_printhead
+      - Aufruf issue
+         - Instanziierung der OctoPrint_API-Klasse
+         - Aufruf der OctoPrint_API post-Funktion
+            - POST-Request erstellen und stellen
+            - Antwort überprüfen und zurückgeben
+         - Rückgabe der Response
+      - Rückgabe der Response
+   - Rückgabe der Response
+- Rückgabe der Response
  
 ## Generell hilfreiche Internetseiten
 Sortiert nach Relevanz:
