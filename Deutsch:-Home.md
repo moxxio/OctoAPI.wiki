@@ -4,10 +4,10 @@ Hier findest du Informationen zu allen Funktionen und der OctoPrint_API Klasse d
 Um die OctoPrint API vollständig ausnutzen zu können, ist es hilfreich, sich die offizielle [Dokumentation](http://docs.octoprint.org/en/master/api/index.html) durchzulesen. Obwohl dieses Skript bereits eine breite Auswahl an Funktionen bereitstellt, ist es vielleicht nötig, dass du für deine Zwecke mein Skript modifizieren oder dein eigenes schreiben musst. Generell ist es wahrscheinlich aber einfacher, eine der vielen vorgefertigten Funktionen zu verwenden.
 
 ## Grundlegender Aufbau des OctoAPI-Skripts
-#### Vorwort
-Mancheiner wird sich fragen, warum der Aufbau des Skripts so verschachtelt ist. Das wurde absichtlich so implementiert, da viele Funktionen zusammengefasst werden können, da sie auf die gleiche URL mit dem gleichen Kommando zugreifen. Die Schachtelung erspart somit letztendlich Schreibart und erleichtert die Code-Wartung im Falle einer API-Änderung.
+### Vorwort
+Mancheiner wird sich fragen, warum der Aufbau des Skripts so verschachtelt ist. Das wurde absichtlich so implementiert, da viele Funktionen zusammengefasst werden können, da sie auf die gleiche URL mit dem gleichen Kommando zugreifen. Die Schachtelung erspart somit letztendlich Schreibarbeit und erleichtert die Code-Wartung im Falle einer API-Änderung.
 
-#### GET-Request
+### GET-Request
 - Aufruf einer spezialisierten Funktion
    - Aufruf der jeweiligen Oberfunktion (falls vorhanden)
       - Aufruf der retrieve-Funktion
@@ -32,7 +32,7 @@ Beispiel:
     - Rückgabe des Dictionarys
 - Rückgabe des Completion-Wertes aus dem Dictionary
 
-#### POST-Request
+### POST-Request
 - Aufruf einer spezialisierten Funktion
    - Aufruf der jeweiligen Oberfunktion (falls vorhanden)
       - Aufruf der issue-Funktion
