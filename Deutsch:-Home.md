@@ -64,4 +64,4 @@ Sortiert nach Relevanz:
 - http://docs.octoprint.org/en/master/api/index.html
 - https://de.wikipedia.org/wiki/HTTP-Statuscode
 
-*Wer Fehler findet darf sie behalte ;)*
+*Wer Fehler findet darf sie behalten ;)*
