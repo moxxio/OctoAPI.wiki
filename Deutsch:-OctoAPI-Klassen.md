@@ -1,3 +1,5 @@
+
+***
 # OctoAPI Klassen
 ## OctoPrint_API
 #### Attribute
@@ -7,7 +9,7 @@ private
 
 #### Methoden
 Konstruktor
-- __init__(self)
+- "__init__"(self)
    * does: lädt und definiert die _config, deklariert das _session-Attribut
 
 public
