@@ -20,7 +20,7 @@ Mancheiner wird sich fragen, warum der Aufbau des Skripts so verschachtelt ist. 
    - Rückgabe des Oberfunktionsrückgabewertes
 - Rückgabe der spezielisierten Funktion
 
-Beispiel:
+#### Beispiel:
 - Aufruf get_completion
    - Aufruf get_job_dict
       - Aufruf retrieve
@@ -45,7 +45,7 @@ Beispiel:
    - Rückgabe des Oberfunktionsrückgabewertes
 - Rückgabe der spezielisierten Funktion
 
-Beispiel:
+#### Beispiel:
 - Aufruf post_home
    - Aufruf post_printhead
       - Aufruf issue
