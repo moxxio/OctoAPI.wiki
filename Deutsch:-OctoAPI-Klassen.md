@@ -41,3 +41,5 @@ public
 private
 - _load_config(self)
    * does: lädt die .octoapi.conf aus dem Homeverzeichnis des Benutzers
+
+* Wer Fehler findet darf sie behalten *
