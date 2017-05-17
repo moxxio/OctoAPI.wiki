@@ -5,7 +5,7 @@ Um die OctoPrint API vollständig ausnutzen zu können, ist es hilfreich, sich d
 
 ## Grundlegender Aufbau des OctoAPI-Skripts
 ### Vorwort
-Mancheiner wird sich fragen, warum der Aufbau des Skripts so verschachtelt ist. Das wurde absichtlich so implementiert, da viele Funktionen zusammengefasst werden können, da sie auf die gleiche URL mit dem gleichen Kommando zugreifen. Die Schachtelung erspart somit letztendlich Schreibarbeit und erleichtert die Code-Wartung im Falle einer API-Änderung.
+Manch einer wird sich fragen, warum der Aufbau des Skripts so verschachtelt ist. Das wurde absichtlich so implementiert, da viele Funktionen zusammengefasst werden können, da sie auf die gleiche URL mit dem gleichen Kommando zugreifen. Die Schachtelung erspart somit letztendlich Schreibarbeit und erleichtert die Code-Wartung im Falle einer API-Änderung.
 
 ### GET-Request
 - Aufruf einer spezialisierten Funktion
@@ -63,5 +63,8 @@ Sortiert nach Relevanz:
 - http://docs.python-requests.org/en/master/
 - http://docs.octoprint.org/en/master/api/index.html
 - https://de.wikipedia.org/wiki/HTTP-Statuscode
+
+## Noch Fragen oder Probleme?
+Bei Fragen oder Problemen könnt ihr gerne Beiträge in die issues-Abteilung posten.
 
 *Wer Fehler findet darf sie behalten ;)*
